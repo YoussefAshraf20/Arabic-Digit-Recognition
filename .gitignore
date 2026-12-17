@@ -1,9 +1,22 @@
 
-venv/
+# Python
 __pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+venv/
+.venv/
+
+# PyInstaller build files
 build/
 dist/
 *.spec
-*.pyc
-launcher.py
-Start_App.bat
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
